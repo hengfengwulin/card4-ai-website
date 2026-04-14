@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>学习成果 | Card4 AI 卡片4人工智能学习站</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">Card4 AI 卡片4人工智能学习站</a>
+      <nav class="nav">
+        <a href="index.html">首页</a>
+        <a class="active" href="learning.html">学习成果</a>
+        <a href="qa.html">AI问答</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="section page-hero">
+      <div class="container">
+        <p class="eyebrow">Learning Showcase 学习成果展示</p>
+        <h1>学习成果展示</h1>
+        <p class="section-desc">围绕教学卡片 1、2、3 梳理学习过程、实际操作与阶段性反思，并展示真实项目成果。</p>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container card-grid">
+        <article class="showcase-card">
+          <span class="card-tag">教学卡片 1</span>
+          <h2>基础工具、账号、平台认知与学习准备</h2>
+          <p><strong>任务目标：</strong>完成基础工具、账号、平台认知与学习准备。</p>
+          <p><strong>我的实操：</strong>了解并使用 AI 工具，开始建立个人学习记录。</p>
+          <p><strong>我学到了什么：</strong>AI 工具不是单个软件，而是由模型、产品、平台和工作流组成。</p>
+          <p><strong>我的复盘：</strong>学习 AI 不能只记工具名，要理解每个工具在系统里的角色。</p>
+        </article>
+
+        <article class="showcase-card">
+          <span class="card-tag">教学卡片 2</span>
+          <h2>提示词、Markdown 和 JSON 知识整理</h2>
+          <p><strong>任务目标：</strong>学习提示词、Markdown（轻量标记语言）、JSON（结构化数据格式）和知识整理方法。</p>
+          <p><strong>我的实操：</strong>练习提示词拆解，使用 Markdown（轻量标记语言）做笔记，理解 JSON（结构化数据格式）的结构化表达。</p>
+          <p><strong>我学到了什么：</strong>提示词负责表达需求，Markdown（轻量标记语言）适合整理内容，JSON（结构化数据格式）适合让机器理解结构。</p>
+          <p><strong>我的复盘：</strong>清楚表达需求，比单纯会用工具更重要。</p>
+        </article>
+
+        <article class="showcase-card">
+          <span class="card-tag">教学卡片 3</span>
+          <h2>AI 生图、生视频、生音频与工作流实践</h2>
+          <p><strong>任务目标：</strong>学习 AI 生图、生视频、生音频、API（应用程序接口）、HTTP 请求（网络请求方式）、首尾帧视频和 ComfyUI（节点式工作流工具）。</p>
+          <p><strong>我的实操：</strong>完成苹果产品宣传动画、Q版头像、API（应用程序接口）请求测试，并理解 ComfyUI（节点式工作流工具）的工作流思维。</p>
+          <p><strong>我学到了什么：</strong>API（应用程序接口）是程序调用能力的入口，HTTP 请求（网络请求方式）是发送任务的动作，首尾帧能控制视频开始和结束，ComfyUI（节点式工作流工具）是节点式工作流工具。</p>
+          <p><strong>我的复盘：</strong>我开始从“点按钮使用工具”转向“理解流程并指挥 AI 完成任务”。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container reserve-grid">
+        <article class="reserve-card reserve-apple">
+          <div>
+            <p class="eyebrow">Project Showcase 项目展示</p>
+            <h2>苹果宣传动画成果</h2>
+            <p>这里展示苹果风格宣传动画的视频成果，可直接播放查看整体节奏、画面与表现方式。</p>
+            <p>如果视频未成功加载，页面仍会保留这段说明文字，方便后续继续补充或替换素材。</p>
+          </div>
+          <div class="media-frame">
+            <video class="showcase-media" controls preload="metadata">
+              <source src="assets/apple-promo.mp4" type="video/mp4">
+              你的浏览器暂不支持 video（视频）播放。这里应显示苹果宣传动画成果。
+            </video>
+            <p class="media-note">Video 视频文件：apple-promo.mp4 苹果宣传动画素材</p>
+          </div>
+        </article>
+
+        <article class="reserve-card reserve-avatar">
+          <div>
+            <p class="eyebrow">Project Showcase 项目展示</p>
+            <h2>Q版头像成果</h2>
+            <p>这里展示 Q 版头像图片成果，用于呈现角色风格、色彩表现和生成效果。</p>
+            <p>如果图片未成功加载，页面仍会保留这段说明文字，方便后续继续补充或替换素材。</p>
+          </div>
+          <div class="media-frame">
+            <img
+              class="showcase-media showcase-image"
+              src="assets/q-avatar.png"
+              alt="Q版头像成果展示"
+              loading="lazy"
+            >
+            <p class="media-note">Image 图片文件：q-avatar.png Q版头像素材</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

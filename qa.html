@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI问答 | Card4 AI 卡片4人工智能学习站</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">Card4 AI 卡片4人工智能学习站</a>
+      <nav class="nav">
+        <a href="index.html">首页</a>
+        <a href="learning.html">学习成果</a>
+        <a class="active" href="qa.html">AI问答</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="section page-hero">
+      <div class="container">
+        <p class="eyebrow">Static Demo 静态演示</p>
+        <h1>AI 问答界面</h1>
+        <p class="section-desc">当前为静态演示版，已包含输入框、提问按钮和回答区域，后续可直接接入真实 API（应用程序接口）。</p>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <div class="qa-shell">
+          <div class="qa-panel">
+            <label class="qa-label" for="questionInput">输入你的问题</label>
+            <div class="qa-form">
+              <input id="questionInput" type="text" placeholder="例如：什么是 API（应用程序接口）？">
+              <button id="askButton" type="button">提问</button>
+            </div>
+          </div>
+
+          <div class="qa-answer" id="answerBox">
+            <p class="answer-label">AI 回答区域</p>
+            <p>这里会显示模拟回答内容。当前是静态前端演示，后续会接入真实 API（应用程序接口）与知识库 RAG（检索增强生成）。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const questionInput = document.getElementById('questionInput');
+    const askButton = document.getElementById('askButton');
+    const answerBox = document.getElementById('answerBox');
+
+    function getMockAnswer(question) {
+      const normalizedQuestion = question.toLowerCase();
+
+      if (normalizedQuestion.includes('api')) {
+        return 'API（应用程序接口）是程序调用能力的入口，HTTP 请求（网络请求）是把任务发送出去的动作。';
+      }
+
+      if (normalizedQuestion.includes('comfyui')) {
+        return 'ComfyUI（节点式工作流工具）可以把模型、提示词、参数和输出流程用节点连接起来。';
+      }
+
+      if (question.includes('首尾帧')) {
+        return '首尾帧（first frame / last frame，第一帧 / 最后一帧）用于控制视频从哪里开始、到哪里结束。';
+      }
+
+      return '这是静态演示回答，后续会接入真实 API（应用程序接口）和知识库 RAG（检索增强生成）。';
+    }
+
+    function renderAnswer() {
+      const question = questionInput.value.trim();
+
+      if (!question) {
+        answerBox.innerHTML = `
+          <p class="answer-label">AI 回答区域</p>
+          <p>请先输入问题。</p>
+        `;
+        return;
+      }
+
+      const answer = getMockAnswer(question);
+
+      answerBox.innerHTML = `
+        <p class="answer-label">AI 回答区域</p>
+        <p><strong>你的问题：</strong>${question}</p>
+        <p><strong>模拟回答：</strong>${answer}</p>
+      `;
+    }
+
+    askButton.addEventListener('click', renderAnswer);
+
+    questionInput.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter') {
+        renderAnswer();
+      }
+    });
+  </script>
+</body>
+</html>
